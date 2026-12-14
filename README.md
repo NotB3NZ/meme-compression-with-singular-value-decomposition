@@ -1,3 +1,4 @@
+
 # MATH 176 Mini Project
 
 Two numerical analysis notebooks with saved outputs and the source images for the meme study.
