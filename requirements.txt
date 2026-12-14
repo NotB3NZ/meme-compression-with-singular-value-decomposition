@@ -1,0 +1,6 @@
+ipykernel==7.4.0
+ipython==9.19.1
+matplotlib==3.11.2
+numpy==2.5.5
+Pillow==13.0.0
+scipy==1.17.1
