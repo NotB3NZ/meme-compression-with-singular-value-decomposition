@@ -278,4 +278,6 @@ The experiment uses Python, NumPy, SciPy, Pillow, Matplotlib, and Jupyter. See P
 
 ## Authors
 
-*Author names pending confirmation.*
+(1) Brian Benedict de Castro [3-BSDS]
+(2) Maryselle Sales [3-BS AMAT]
+(3) Allexus Angello Gulleban  [3-BSDS]
