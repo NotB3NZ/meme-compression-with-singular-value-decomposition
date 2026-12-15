@@ -1,0 +1,13 @@
+subset,category,n_images,n_reached,rank_q1,rank_median,rank_q3,storage_reduction_median_pct
+Complete,Reaction,30,30,22.5,50.5,74.75,80.2541732788086
+Complete,Multi-panel,30,30,45.25,71.5,95.25,72.04303741455078
+Complete,Text-heavy,30,30,30.75,49.0,70.5,80.84068298339844
+Crop loss ≤ 10%,Reaction,25,25,22.0,42.0,79.0,83.57772827148438
+Crop loss ≤ 10%,Multi-panel,26,26,44.25,64.5,95.25,74.78008270263672
+Crop loss ≤ 10%,Text-heavy,24,24,32.25,49.5,72.0,80.64517974853516
+No upscaling,Reaction,25,25,24.0,48.0,76.0,81.231689453125
+No upscaling,Multi-panel,26,26,45.25,71.5,95.25,72.04303741455078
+No upscaling,Text-heavy,26,26,30.75,49.5,70.5,80.64517974853516
+Both conditions,Reaction,21,21,22.0,42.0,79.0,83.57772827148438
+Both conditions,Multi-panel,22,22,44.25,61.0,95.25,76.14860534667969
+Both conditions,Text-heavy,21,21,30.0,50.0,71.0,80.44967651367188

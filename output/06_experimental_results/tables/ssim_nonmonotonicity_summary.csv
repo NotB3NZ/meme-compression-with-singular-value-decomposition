@@ -1,0 +1,5 @@
+category,n_images,n_images_decreasing,pct_images_decreasing,n_consecutive_comparisons,n_decreases,pct_comparisons_decreasing,largest_decrease,image_id_of_largest,image_category_of_largest,before_rank,after_rank,images_drop_gt_0001,images_drop_gt_001
+Overall,90,36,40.0,22860,103,0.45056867891513563,0.06161258163936789,M16,Multi-panel,4,5,30,9
+Reaction,30,7,23.333333333333332,7620,11,0.14435695538057744,0.013779410683673388,R05,Reaction,2,3,6,2
+Multi-panel,30,13,43.333333333333336,7620,29,0.3805774278215223,0.06161258163936789,M16,Multi-panel,4,5,11,4
+Text-heavy,30,16,53.333333333333336,7620,63,0.8267716535433071,0.024409662868772664,T05,Text-heavy,2,3,13,3
