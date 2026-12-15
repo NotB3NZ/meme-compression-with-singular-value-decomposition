@@ -1,0 +1,4 @@
+# The cache compares these files by SHA-256, including line endings.
+/prepare.py -text
+/output/06_experimental_results/data/*.csv -text
+/results/phase1/selection.csv -text

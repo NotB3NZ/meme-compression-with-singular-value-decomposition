@@ -1,0 +1,3 @@
+# Optional browser interface for a standalone local Jupyter installation.
+-r requirements.txt
+jupyterlab==4.7.0
