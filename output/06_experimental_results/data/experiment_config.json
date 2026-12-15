@@ -1,0 +1,641 @@
+{
+  "configuration": {
+    "baseline": "Pillow mode F, bilinear downsample and restore, float64 for scoring",
+    "categories": [
+      "Reaction",
+      "Multi-panel",
+      "Text-heavy"
+    ],
+    "complete_rank_range_inclusive": [
+      1,
+      255
+    ],
+    "computational_dtype": "float64",
+    "energy_target_full_spectrum": 0.99,
+    "image_dimensions": [
+      512,
+      512
+    ],
+    "methodology_sha256": "da59e86157a2e03a7d3d6ac3f5f6f32875cb2b7258434cf2f4a8aa2d3e474283",
+    "methodology_version": "phase-6a.1",
+    "package_versions": {
+      "Pillow": "13.0.0",
+      "numpy": "2.5.5",
+      "scipy": "1.17.1"
+    },
+    "paired_tie_atol": 1e-12,
+    "preprocessing": {
+      "manifest_sha256": "f883619d0a520e050bf730f77acacdccf18e74e9914885299311dd264bd44d2f",
+      "method": "EXIF transpose, white alpha composite, center square crop, grayscale L, Lanczos resize",
+      "script_sha256": "70b9c9effbb0a5a6d1db4409256648a18bc9e0ca440cb06596008141b10b9434",
+      "selected_images": {
+        "M01": {
+          "category": "Multi-panel",
+          "file_sha256": "bb3ae000eb68c8c5fad3d51f5581555203092bff9f6aedf82f3438d99f0e42a7",
+          "gray_sha256": "ee81a4361495bd8767af279547544c6430af6a9e7c65ee880d1d6def57d1d897",
+          "source": "multipanel_memes/072bddcca04d688a1f9df25518df1d93.jpg"
+        },
+        "M02": {
+          "category": "Multi-panel",
+          "file_sha256": "6d8412ca1185c587d9a9642d4d12dff0bd4c457b6950cc4dfbeaca100258e088",
+          "gray_sha256": "937a03577c5a1ccc2ad984deede4ae3b0b245f6100daabebe717b2393a129965",
+          "source": "multipanel_memes/1723bbab885d6c902fb3f36d85907546.jpg"
+        },
+        "M03": {
+          "category": "Multi-panel",
+          "file_sha256": "7060a9d3e58e57bd2119e0d9dcab458891272ed3057092821675f89d68b76349",
+          "gray_sha256": "41d29e1a9f1ce99d4a5e9f4d00e4363b53da4fb3a691de821eb058064b2b958b",
+          "source": "multipanel_memes/2000e79d186c1837697793d75e9c4ea9.jpg"
+        },
+        "M04": {
+          "category": "Multi-panel",
+          "file_sha256": "40df4b8a13fac66e26c435e2d585d4ce86eb6b20bad8b0528de6e9c722d9fca2",
+          "gray_sha256": "2bdc1c68c99dd262173f1df7e84d942d8fe49e4ff59ebd2659222875185f24b5",
+          "source": "multipanel_memes/3940682d27daa0b19b5e68531d778e71.jpg"
+        },
+        "M05": {
+          "category": "Multi-panel",
+          "file_sha256": "e61517127637b9840cdb5b19061fe607e25dac0ef0ea49d8a915de728661f358",
+          "gray_sha256": "a9c5de44645385685f33aa2693568958ed4e068828355354f985b4efe6a1434b",
+          "source": "multipanel_memes/dc0644e49f9e00c8d300b3d20d68b248.jpg"
+        },
+        "M06": {
+          "category": "Multi-panel",
+          "file_sha256": "5c7037f0f67734282223e22f74a0a17d1a29a799c52c2312c101a8f74206c85d",
+          "gray_sha256": "1737e63ec0fd50cabece493056c73558aece591264c329dfacc4bc26083a0d4c",
+          "source": "multipanel_memes/download.png"
+        },
+        "M07": {
+          "category": "Multi-panel",
+          "file_sha256": "34b20ff7aca7177287e29f1759d8111f42cbddb0019ddc9a00759af607aa8aad",
+          "gray_sha256": "ba71c41121c4d26c56f9e4d24b414a54a2d213f8a1e0a9bc3d08aa3ecf36e73d",
+          "source": "multipanel_memes/images (1).jpeg"
+        },
+        "M08": {
+          "category": "Multi-panel",
+          "file_sha256": "a9e440e2160f8839fb33a08b6ed049dbe9df9b404192fff4500e1e744192f927",
+          "gray_sha256": "e0745e79d45597d20b23b29048fcba39ca5854693e205ff20797984ec5a0f630",
+          "source": "multipanel_memes/images.jpeg"
+        },
+        "M09": {
+          "category": "Multi-panel",
+          "file_sha256": "a513fe2b9882ca1daf93373570d5af3194e7aa29d6739955859b80794ccbff94",
+          "gray_sha256": "2b7a97883f877e3ce28d1e58595f64df425de54e55b62783d228304e8209b7b6",
+          "source": "multipanel_memes/5e2419d0a017a918dbb07054f6825060.jpg"
+        },
+        "M10": {
+          "category": "Multi-panel",
+          "file_sha256": "9ff755e4846ac5da1d9fa41f1b8a34d8a09e06809469457dbb7557aec08fe49b",
+          "gray_sha256": "5280421e56ad981828dbb399cbd1ca1a5ea4dc0be4ca9302b1e2ba397e708421",
+          "source": "multipanel_memes/83b2431773bd428e924fef78af88062f.jpg"
+        },
+        "M11": {
+          "category": "Multi-panel",
+          "file_sha256": "6b0a7bd153ec507be5adc7d27999cf4196359112a071334820d367f71421596f",
+          "gray_sha256": "e2400e44247013a13566c5076dfab39e74184051c96b926b153a36df2f2c428a",
+          "source": "multipanel_memes/0b16b0ed18823c16cc50765c90af2569.jpg"
+        },
+        "M12": {
+          "category": "Multi-panel",
+          "file_sha256": "7437449733a752c5a4da7633568a77fb5a01b433813ef5431611214befb3cb5d",
+          "gray_sha256": "2c60e1d5485d43ef9c35c11510a90c70922eed40427c8192cdbfe4268410bddd",
+          "source": "multipanel_memes/98b85013def78e331d0ec37e474284a5.jpg"
+        },
+        "M13": {
+          "category": "Multi-panel",
+          "file_sha256": "3c1e32cac6c96c4ab69e5969516fd1955c53aa0d3e94a39b5c49cbeb119e12ab",
+          "gray_sha256": "1fb78ea5268aaa418fbe84f1e02771560a37f41b8e76f37c79c6cb7eb0872ac8",
+          "source": "multipanel_memes/fb228b6d212bc2f605491d963eb73672.jpg"
+        },
+        "M14": {
+          "category": "Multi-panel",
+          "file_sha256": "f68c7b197925090bfecdb02234a9a8390af1ade20868d30568bd0753745a4861",
+          "gray_sha256": "a78f1b1976775df5824e24bb8f198c5a75eea00d0a97c027c79492ed67bbf699",
+          "source": "multipanel_memes/3cd35266897560a73acab1f31378fb09.jpg"
+        },
+        "M15": {
+          "category": "Multi-panel",
+          "file_sha256": "ed852332ea5e6915098c868d9f2a7654209a887f9bd8ef784daa2a91175cbc16",
+          "gray_sha256": "f9d4ff0d9e3d8f1dceb135e73c06634d3bb42910311f61ac363f7e072c404f17",
+          "source": "multipanel_memes/ce186a8cb96df63f5d76052e425243bf.jpg"
+        },
+        "M16": {
+          "category": "Multi-panel",
+          "file_sha256": "cf4dee77ddea3cacaa6fa15138241a0e06c0340b541e0746339916632ea7898f",
+          "gray_sha256": "99e60a1da41e16ca3214e5be48a6bc0065d6a89294181dcd768126ea9802bfe6",
+          "source": "multipanel_memes/ed58d9ef9fd0f6cd938c678fe45ba639.jpg"
+        },
+        "M17": {
+          "category": "Multi-panel",
+          "file_sha256": "2cd9eede9e51b679079769a710e73609bf688756742b4ba74945dc766fdbb47e",
+          "gray_sha256": "6249c5311c4acb31ed76b74de6a2f9041b7214b6f43c2f2e01d46b89e1874a3a",
+          "source": "multipanel_memes/dd7edd9b36d518eb7bbe857fe4725259.jpg"
+        },
+        "M18": {
+          "category": "Multi-panel",
+          "file_sha256": "3d7daa26b92234033a8cb9d7fc4c973a1b4d3d7ef5880d3e544234b973e20240",
+          "gray_sha256": "023a16e0ff2547133275c099da06220a36ac5bf5f9db9c2f05151afb754e3ed0",
+          "source": "multipanel_memes/fe9529fc40f597bf121d4d0aebdcdc35.jpg"
+        },
+        "M19": {
+          "category": "Multi-panel",
+          "file_sha256": "5689ffa26e181b3c5a2d9d30d5be375f0b940ab6dac0ecd647d2718534a04956",
+          "gray_sha256": "b21540dcb28d8da8eed5a4a9ede940c913e9a1b5cabc278d2a0f4ac5e3946dfd",
+          "source": "multipanel_memes/98cf9c2c37295eab771ccbc716acb43c.jpg"
+        },
+        "M20": {
+          "category": "Multi-panel",
+          "file_sha256": "b983e96ef4b73d225c27ed0a9dbd8ee310f4ccad9b26893cdaa779dd58b967c3",
+          "gray_sha256": "e66d909bee40be2bf8464204c2ac3167ff93238638be6c23bec9cbdc79a272a4",
+          "source": "multipanel_memes/d97a6067590fc076a18e1326809e92d9.jpg"
+        },
+        "M21": {
+          "category": "Multi-panel",
+          "file_sha256": "a7dfa87dd2f05ee0324defbceaf81fcc1717c2d8b11ed4a5b0b41dbcf62b83c1",
+          "gray_sha256": "ebe11f08fb3e627fc81ffc398afa5885ef5a6c7931828f7b29c6834faf9e5da6",
+          "source": "multipanel_memes/eb563e53968c469b13bbb3bb028f083f.jpg"
+        },
+        "M22": {
+          "category": "Multi-panel",
+          "file_sha256": "4551fa1f59b3d4f19f52a29d1dd643a8838d0c118df31aa3fb9dd3a117e358e8",
+          "gray_sha256": "69c166822bf276be703b643a7fbb4e46f3b2c503ec1d3bfff1154acdbfdf9f98",
+          "source": "multipanel_memes/a6f8b0104435d72835bcf924e5f93070.jpg"
+        },
+        "M23": {
+          "category": "Multi-panel",
+          "file_sha256": "d086c8de02c9bceff8651cef7fa0099521c3fa9aef9fab20132bcbee1ba18b2b",
+          "gray_sha256": "19eaddf11a2cd5280fbd7d90d5b54b6a89137155297ba0a3d45eadc7cc5de5dc",
+          "source": "multipanel_memes/384200cc9e14f0d0a3d0a7ef7cfc751a.jpg"
+        },
+        "M24": {
+          "category": "Multi-panel",
+          "file_sha256": "b05f90e3ec1a23dc4c6cf6e695511752116e602b26574aa35e8016a5863477ac",
+          "gray_sha256": "522459d52ba908e563a77bb822c59209b3b05990ad28048c62c0c5224e52d18a",
+          "source": "multipanel_memes/ea56877f732776fd2546a9aafbd43613.jpg"
+        },
+        "M25": {
+          "category": "Multi-panel",
+          "file_sha256": "1abf77988d529be4a1a0f4128dd1c85d962324ea7de9df51084142296ed771bd",
+          "gray_sha256": "461fdbb73772a9b84bd51e57e3211b54d9c57a8e841825fecc6a5839684da0d8",
+          "source": "multipanel_memes/b8ba76c4af66fe51218a0f0742d777e1.jpg"
+        },
+        "M26": {
+          "category": "Multi-panel",
+          "file_sha256": "ac2ad2a8a61457620e1a8ae9d09c601f607df09bb74796dc0b7182bd9e573be3",
+          "gray_sha256": "73e3484b60b31e130bacaa32b30a8f586b23e466a8d9e144f155b607d04b9333",
+          "source": "multipanel_memes/afddf48a1cdef703d2ae894d4242de50.jpg"
+        },
+        "M27": {
+          "category": "Multi-panel",
+          "file_sha256": "ee3467da88704d577d356fb286d11985da7baa4c83514d1e983ba2c58d31b82b",
+          "gray_sha256": "3bbde205b23d02a334868093c4570823f537fee0a756419338dc517324e511b4",
+          "source": "multipanel_memes/06916b55a0fa2a32fe2ebc5e1cb20241.jpg"
+        },
+        "M28": {
+          "category": "Multi-panel",
+          "file_sha256": "c5b87316dd0a0cdb39c3ecad771eb29e0d3f3468c40c723392b570f29dc62b33",
+          "gray_sha256": "eaafebf74fe3d7b8cb7105d201ce2e7bdc9ba1f46a43c7815b3ed6567a158d2e",
+          "source": "multipanel_memes/66180a77b8617f1c6544147f7d255a1b.jpg"
+        },
+        "M29": {
+          "category": "Multi-panel",
+          "file_sha256": "8b8e7e06d90e127681f59df0f494fe7d428b9237d952a2a076831be6ef56c393",
+          "gray_sha256": "1b9b7b9ab24a5d914f0c62be591d704908b70da84a340d7027ba9d3db83e6815",
+          "source": "multipanel_memes/057d13f76d29741e099b8c10d487eea8.jpg"
+        },
+        "M30": {
+          "category": "Multi-panel",
+          "file_sha256": "0e2eec803673ab4c1f661dece67172b631cc980fab85138ef3196ca8be42d49d",
+          "gray_sha256": "1c000503f74ae325db7a17bc4500281eeb6d30cb815e7492752862d9dfe4d1c5",
+          "source": "multipanel_memes/d9d94147407a56a1a2d29bbecdfcecee.jpg"
+        },
+        "R01": {
+          "category": "Reaction",
+          "file_sha256": "9f41093f8ff12a327c4fa288c973a96b27f530e63b1e516adda644a4f991df07",
+          "gray_sha256": "b9212fc10577942f8065504380df9453d4d84fe84a2d1c30b0349f179a48d165",
+          "source": "reaction_memes/6c341976d34729bf7187077c78e9a711.jpg"
+        },
+        "R02": {
+          "category": "Reaction",
+          "file_sha256": "b403f14578d10cc789c4bb00b0158eb4d0e31ca0c5b0df6530242c701feade13",
+          "gray_sha256": "0f769d19697bdf7fbc2fd8d9fba5a86d716a2eab883ab0e41b9f59b1f3fc5de5",
+          "source": "reaction_memes/7a547d30cce2da66bdcfcf95978b9eaf.jpg"
+        },
+        "R03": {
+          "category": "Reaction",
+          "file_sha256": "01c7e3157cb36008a61d4a07842f74a2ae9f54dd35d9eeed5070b84bfda55535",
+          "gray_sha256": "8558d841bb03ab09eb971ada0c028b71d59078656bd58214ee0b83dcc13c9e1f",
+          "source": "reaction_memes/8cef642481853f378a453a318ef7f205.jpg"
+        },
+        "R04": {
+          "category": "Reaction",
+          "file_sha256": "45ab8c52dd71171a2525f1031c2d98d5b2a54c65480c865c517719a189e703a1",
+          "gray_sha256": "f234d28e39e60634b76f1975607eaa05af233abb5ab8d3d084a4ccdfe7149d33",
+          "source": "reaction_memes/9de49fdca2661f03a5a92460065d6668.jpg"
+        },
+        "R05": {
+          "category": "Reaction",
+          "file_sha256": "83f366aab3f2897226305c4c8a636c45a04be4a2e89d49f7e72b7798fbe24770",
+          "gray_sha256": "fb1b1ee14313ef6b7d1b8bc20c3cfe01b0ed0782250311afc0ecc890a5314b61",
+          "source": "reaction_memes/bfbbd5ec459bfd4bb468f12bc1d6c5c9.jpg"
+        },
+        "R06": {
+          "category": "Reaction",
+          "file_sha256": "d329ef873df3a7ac2078470589095526d07454b0e4154af15d7094698676f988",
+          "gray_sha256": "dd40c47cfa5f4fae0f058b181869d3bab3f68b8fd0b3e26d3120f5ef3f3a6d1d",
+          "source": "reaction_memes/c1718cbf352a6b35a99ed3c7390618d6.jpg"
+        },
+        "R07": {
+          "category": "Reaction",
+          "file_sha256": "3a229f1d7a31e89cfcf9a25941e95d32e1db23ec91f996595fca567ac5c826f6",
+          "gray_sha256": "9250ccbc32d671b0be9f1cd31893a71da439d2139bd002188dbd1da7008d9d8e",
+          "source": "reaction_memes/cc9adfd16f88b0980a61eefb9b749b8b.jpg"
+        },
+        "R08": {
+          "category": "Reaction",
+          "file_sha256": "76ca23a75eec487e94ed54e62d0f5a3492dd83eb1a5972ce04a2b9d7ca3e548f",
+          "gray_sha256": "83ce5d43e7197a5b41e5ada7ecf9faf0a853fafab28fd3bf41e982a201f29efa",
+          "source": "reaction_memes/e43605483b33f9b3a0848c8a74a5c8cc.jpg"
+        },
+        "R09": {
+          "category": "Reaction",
+          "file_sha256": "dd4820e5edc6fa6345fd61c91903a17fded09d1e9a222370c46f547d5106460c",
+          "gray_sha256": "c319b49af7155c8e2b1f37fb365d0c1fc2ea2c56c499a3378ea83846aa24052e",
+          "source": "reaction_memes/613d9f2b046d49f0d2626ca248c32bce.jpg"
+        },
+        "R10": {
+          "category": "Reaction",
+          "file_sha256": "4aa0c9636584a3faee01f59f3cee47f946f1d56c7a29ad9363c99076002fc16a",
+          "gray_sha256": "8004643e17994bba71f30576c1a16a79cc71be0a426160eeecb7d8c742340dcd",
+          "source": "reaction_memes/b348896f7abb93f7c173bc16f2ff9d17.jpg"
+        },
+        "R11": {
+          "category": "Reaction",
+          "file_sha256": "5baba1655ce434faa79bd691ded8f90d4765ec46093eb0cfa298819a37f3ec0e",
+          "gray_sha256": "c0399adf1d531fe48d6a7c39a1d05c87a364d7e1207024edbe043ff6d346a3c0",
+          "source": "reaction_memes/27c4252553544d9fd030fa444e37fbe3.jpg"
+        },
+        "R12": {
+          "category": "Reaction",
+          "file_sha256": "348577de071cd59ba7d489eae6fbfe8589f214e611196bcc49ac6f35d5fa7d06",
+          "gray_sha256": "30efeee72db90602975fda22fcbf5cb5650d0616108df3e8245b2bd96a81d643",
+          "source": "reaction_memes/bf85a98cabbdd659834cfd4446922d42.jpg"
+        },
+        "R13": {
+          "category": "Reaction",
+          "file_sha256": "c998f196ca9fd2653ccb000e1e25bb4469414ed05c60fe2590272a288b1b0d74",
+          "gray_sha256": "36262c07a188fcdeebf03a1175f015cc9c0d0e836bf1fde994c83f08beec05e2",
+          "source": "reaction_memes/4ada6f4fd8319a909270b806da865850.jpg"
+        },
+        "R14": {
+          "category": "Reaction",
+          "file_sha256": "ebad098a41b2e88936bee65fea452d9cadc6ba8322ed6350d733a04ea32a8efa",
+          "gray_sha256": "94f15e960f65809e84fc8e3f1d66b236962ac22cf6eeeffbac46503555d4f882",
+          "source": "reaction_memes/db8a9bdc69ca6e45b3c123054c964d94.jpg"
+        },
+        "R15": {
+          "category": "Reaction",
+          "file_sha256": "c5b891c161a7d4f5b2bddcc8dadd3ebfd5574af1653905b384c40d3322fc26c3",
+          "gray_sha256": "2f6d00c1580099ab1072eba16e7de15523051c61fcde44c13d70b38a6f1d3472",
+          "source": "reaction_memes/358dac5dfc20597f031364ebdbc79923.jpg"
+        },
+        "R16": {
+          "category": "Reaction",
+          "file_sha256": "fc967067203c5ab52fc4cfdc4f5fb60a59beec44ba8f3667346589d363509467",
+          "gray_sha256": "567923e629be90fe76756b990051ada2ce890eb29c29c79ce3aac31b15ac9b12",
+          "source": "reaction_memes/355ebbf379972f6e6b3305de403ed2f4.jpg"
+        },
+        "R17": {
+          "category": "Reaction",
+          "file_sha256": "e5a6c915ce18ea8a7df4cee4be9146d6ca2213a50e1bd728863cee8cb62aa1ab",
+          "gray_sha256": "5b0a533571c238118be411509b174ccff4d0db5dafb8ffc1a23e10b4f37ce039",
+          "source": "reaction_memes/d6cc6b65b407cdedea64e775ffaabda0.jpg"
+        },
+        "R18": {
+          "category": "Reaction",
+          "file_sha256": "557aa892570b56d770b7ab977011f576c482fdbaaa5abf086ff6d84603effa84",
+          "gray_sha256": "93ab2c461a415ecba237c17793ae58a47c2fb50183bf54167bcf3ef15ef4298c",
+          "source": "reaction_memes/a5cbb9639464e07848b6ab3b3bf77cb5.jpg"
+        },
+        "R19": {
+          "category": "Reaction",
+          "file_sha256": "bd8a4affd354505c6b792316d7891751bb3068fae0355e7ffdc307bb30c609b6",
+          "gray_sha256": "1488dda0220b22dc4eee50ad4acb43daae5481de6ef5324f9fc5da2cf9fd5224",
+          "source": "reaction_memes/695292343e60430f083798c6aac0ccd2.jpg"
+        },
+        "R20": {
+          "category": "Reaction",
+          "file_sha256": "ac2aa2f9704ef320bfad8ba3745aeb290ca5c5708d14c59547cde2cfdc30cdec",
+          "gray_sha256": "b30176c37dd59b897157b92595d4f81b1624198248d07aab79de72fc5c1e6aae",
+          "source": "reaction_memes/3aca6b9fbbee81249742a7fd1197b6cf.jpg"
+        },
+        "R21": {
+          "category": "Reaction",
+          "file_sha256": "528c10b1e7a5e9937902dcfeaae3a321d569093f3ab030a9dd3d14c143645ddf",
+          "gray_sha256": "fd507bf90ea1ae3f5b7da286ae77ee34b65abdc5f2a10aabe74014122476b36d",
+          "source": "reaction_memes/b9ef6f53f70529b8a208a2a2768402ee.jpg"
+        },
+        "R22": {
+          "category": "Reaction",
+          "file_sha256": "a520c9faba9ef468c6245bea4f3dfb1af2c2a6da0cc4117b2e7b1837ab4dd9ce",
+          "gray_sha256": "c4c184ff197d284839a8f56beedb3acdab28d76e52f90e2f078fcb1528e3a7b6",
+          "source": "reaction_memes/b632e65352fe0d6d79ea21409cdbc6cd.jpg"
+        },
+        "R23": {
+          "category": "Reaction",
+          "file_sha256": "0293b49312d5fbb18f3510f25f27b4ee3db075d4adcc076a290b2dd6259e6685",
+          "gray_sha256": "0f4fc025f7d9bdf67e3ab136228306773e67b53b0f6bf1499199cc85158ff972",
+          "source": "reaction_memes/e677b3d2261973bd80a3be93d4e402db.jpg"
+        },
+        "R24": {
+          "category": "Reaction",
+          "file_sha256": "0ae0ee447c4a0589d9cb35852ef205f541b19130f56346b5b64dac54a9d52654",
+          "gray_sha256": "602d13099d0b225e19dd89a4d890c2e496c9c359aab34487eec97fd46ece2e12",
+          "source": "reaction_memes/94afaf826508481e667548502a62c0b4.jpg"
+        },
+        "R25": {
+          "category": "Reaction",
+          "file_sha256": "6a2f18cea46020db200bf2e967922eca2f598d132908ae948dbf9189afe09595",
+          "gray_sha256": "68c53d427839ae0d8fad6deff9dcb62d56803be4f3da788a9116e0ad027d694b",
+          "source": "reaction_memes/ae07830448a6b5300a9526f3abc86a93.jpg"
+        },
+        "R26": {
+          "category": "Reaction",
+          "file_sha256": "05ed79f6dab5aa9b268dfb73e002d41cdff3766f471df5b6af38094b98fc552c",
+          "gray_sha256": "64672a7eb671cc9fe470cd8f2c995b34af33c765e6b2ed1de4199e677801ce7e",
+          "source": "reaction_memes/3e2edde3c0ad9a862aa8b7a98803c7a7.jpg"
+        },
+        "R27": {
+          "category": "Reaction",
+          "file_sha256": "0dc05afa71bbefee9164d7035218340d330b3e88d588ab41688f946c839e2f73",
+          "gray_sha256": "7df9b91361e41e5328390bf4205b015dc9bb8df81f92fd8fc10d7d3da853e6c0",
+          "source": "reaction_memes/23005ad5f1d9d6e41f0cfa67fd5d0d9a.jpg"
+        },
+        "R28": {
+          "category": "Reaction",
+          "file_sha256": "ff3ca47c2cfbc8596e1886bc115174da0b6d7e51fc8ee670ad74bd9655ac2c25",
+          "gray_sha256": "0ce118898c5a0cbc78c742f511cfc322b01f8ba86337b8c7968c56ceb2c505b3",
+          "source": "reaction_memes/7f6e26d336e6986218df37f511f541f7.jpg"
+        },
+        "R29": {
+          "category": "Reaction",
+          "file_sha256": "975016b67e9eb4451ef190e550980f3a6a4ec1776fafa16e4d526a48d9d0b91b",
+          "gray_sha256": "69570c517db06625dc5755bc6763aded9499a7312100be64bc0372edae79903c",
+          "source": "reaction_memes/81cc41ca670a8b3a6fa37eb1b34cb734.jpg"
+        },
+        "R30": {
+          "category": "Reaction",
+          "file_sha256": "e09328fe779a7b01438c36053a91e18ba37a8fe893c13bb965f64f5823c716eb",
+          "gray_sha256": "951a4dc8f44ee0d464040f576d455cf975b0771ccc4d164c3d4ba8db75e19251",
+          "source": "reaction_memes/5cd59f8a19b10da181938ce2945d2a52.jpg"
+        },
+        "T01": {
+          "category": "Text-heavy",
+          "file_sha256": "20660f44fb2e4d13738584c8978c341a7c14d2eab2ee1054a1db352948f85f58",
+          "gray_sha256": "0140d91707ead921edfac324d359ef5fc9e00accd36e8fa1b361331a59ae4cc9",
+          "source": "text_memes/70dd0015ad99bcaa1ae1def8a2b2fc5b.jpg"
+        },
+        "T02": {
+          "category": "Text-heavy",
+          "file_sha256": "24a983de5d8339d12f78cbc89e59b21b60b25a813479dcac5abffe90639f2fd5",
+          "gray_sha256": "c07fb6c436938715e8cbce8805827a9234f9e7d9ea22940571179956f38b2dc5",
+          "source": "text_memes/81ae60465e30adcc585842eadf3ed915.jpg"
+        },
+        "T03": {
+          "category": "Text-heavy",
+          "file_sha256": "eafdf307b132c7fd40c3a8d63f4f922600dfac8f9c842c594dec32c6c408d7c2",
+          "gray_sha256": "80e1127cae32e55f7f5ecd920ebb6bcc54903ff26846d382618cfe6975c90238",
+          "source": "text_memes/8df0027e35740cd69e6cbbb658231230.jpg"
+        },
+        "T04": {
+          "category": "Text-heavy",
+          "file_sha256": "a156ec41040cb4684aab66a4538a57a6a15e41c46429c02d3961d08625e9cdc4",
+          "gray_sha256": "8618a07c1bf65e2acf677e5ad80d8a88974e72f2edf192b08cb1b73ac2a6951a",
+          "source": "text_memes/8f73a71675daa88808ef4eb1d1e94695.jpg"
+        },
+        "T05": {
+          "category": "Text-heavy",
+          "file_sha256": "81775572b1b320bb39e48eeae84b386187a019aac99d69737a41ebd8b1dfa867",
+          "gray_sha256": "c69e8e994532dd1d446b66b41859cd9ed7fc7733aee8e6d604e64639c5a1ef50",
+          "source": "text_memes/988812228da517b32f44c538054bc347.jpg"
+        },
+        "T06": {
+          "category": "Text-heavy",
+          "file_sha256": "00d5870acdaf0c61931592d3e7222cc249cca45f4d17a87b879950211ce3ba32",
+          "gray_sha256": "cba49fb228b3f1ecc579fac0d1da0813739a70d7bdc91da94e0edace90db94f9",
+          "source": "text_memes/af1d8f8e3fb6e4cd650f4408effeb1b3.jpg"
+        },
+        "T07": {
+          "category": "Text-heavy",
+          "file_sha256": "13c23ae22cbabdc9262c39b361eefd9e5fbab19e0609ad2c34f35863a4489530",
+          "gray_sha256": "1bedb4d2cbb4294819b580a9c0688c46c28b9dcfde3dc15c87698caab201fa70",
+          "source": "text_memes/af8fd31c49cd4fec4f0fce6c21038389.jpg"
+        },
+        "T08": {
+          "category": "Text-heavy",
+          "file_sha256": "fbf49b91bad63d05cb891b555819d5979a677c4739e40a16366d529ecfb52f9a",
+          "gray_sha256": "b8eaf79cbf5b584d6fdd56b7875139fafd5d20fab527cc8e2ccc5ad645259ceb",
+          "source": "text_memes/a654e773e237b7a18fd5484f72394721.jpg"
+        },
+        "T09": {
+          "category": "Text-heavy",
+          "file_sha256": "1c7e67400d3244e01b5146b820065e6b60781066afe182198ae51f7d481bb276",
+          "gray_sha256": "3f28e33aedb9f650f3710d02341c87dacbb55a12b3af0791cb2b1579d81503d6",
+          "source": "text_memes/d43f027e51470000dc56a5ab4e6a0a56.jpg"
+        },
+        "T10": {
+          "category": "Text-heavy",
+          "file_sha256": "7f8556704f60ac7e34c44426f6f71d98bae0aeb429464b530509f300f27b33f7",
+          "gray_sha256": "f50b935bc669018c8bed6c14567f13e8e97296078fe74f98409c8cc680b49bed",
+          "source": "text_memes/d0cf7cc9a6990343b4610a9d3a3df7f6.jpg"
+        },
+        "T11": {
+          "category": "Text-heavy",
+          "file_sha256": "b0922c3f5aa5921e0f5f828e23cc90cb2905b1246f3c9c06465fe9d58cfeb917",
+          "gray_sha256": "5f1f2227d284acc3fb582c45607b3f15911e487e9faa4345e4ea1363efbb37ed",
+          "source": "text_memes/61f15c412b4a995692d14644221839ba.jpg"
+        },
+        "T12": {
+          "category": "Text-heavy",
+          "file_sha256": "ad1ff72a1c766f37f1d390fcbf070906a0277d88d3e62cd30a8cdfb16a6391ff",
+          "gray_sha256": "795cccd7215e63e7a27f6896dafb8523e09fbeb70de7648111529d5b0747ff57",
+          "source": "text_memes/f9f1a70ebf88f262bd124362e8082dc8.jpg"
+        },
+        "T13": {
+          "category": "Text-heavy",
+          "file_sha256": "ab7ea186c27d7ed955e31415f95449ea89afea851f84e085619d72c4783e4852",
+          "gray_sha256": "73da03b3da749073736ee1acccd5a9ed9b7f9930b6d4a6f53462bff0c25a4030",
+          "source": "text_memes/8334dfb6da6a387814850ae01a1b6519.jpg"
+        },
+        "T14": {
+          "category": "Text-heavy",
+          "file_sha256": "f34ca541abe247a352904fe7a051a3014330cb07543bc2a3a611414965abba19",
+          "gray_sha256": "3ee61262e2882e4f667d74d1b93c5deadb58fd29ff749170d537534e960d7c9d",
+          "source": "text_memes/eb38c5eb46cab3a145f291c191fba891.jpg"
+        },
+        "T15": {
+          "category": "Text-heavy",
+          "file_sha256": "7f9ceb282c1b9365bd9353251377bfe09d357f8cd788bc8f394da136d6df90c0",
+          "gray_sha256": "1e334cef9c8162c7e5fc598f8e607558537d99b762544861208d622080733f94",
+          "source": "text_memes/7c83c25f6dd05a8ab7a677c3bd185cf1.jpg"
+        },
+        "T16": {
+          "category": "Text-heavy",
+          "file_sha256": "5a63517bd48797e788aa931f31c9018f325f9472add8be52bc7d2e7f3598b6d4",
+          "gray_sha256": "2fe156bc13f59c3e41623adf4e6a4f7ca22f6f94dcb24f70078bc32e1d62adce",
+          "source": "text_memes/f3c5fdc413da092cc788a8e45f8a1d1f.jpg"
+        },
+        "T17": {
+          "category": "Text-heavy",
+          "file_sha256": "e1d9433edd928919996ad51f44e6fc114134ec6829b3f626c72b4016555d3e9c",
+          "gray_sha256": "ee0c0b41af2a0eaab9ec4496350b68fab3588f666c20c7df28b705cd15d05872",
+          "source": "text_memes/f14ab35f7422036e4162813621d428e1.jpg"
+        },
+        "T18": {
+          "category": "Text-heavy",
+          "file_sha256": "3ceebaa762384dd42622f226ead0a1105c1224e95faed4eaf5c5d1ba177a555c",
+          "gray_sha256": "14d310d9f5e8d9db872fe7d8610ea1b1c0f72632feaf9f6c4a18ffd181b8df7e",
+          "source": "text_memes/39ce39e1a03812f22d961c0279ab6493.jpg"
+        },
+        "T19": {
+          "category": "Text-heavy",
+          "file_sha256": "72e50bdf5c23e80a1bde5e295091a88e27afc624ab7628a2270174123774b5ef",
+          "gray_sha256": "ab30d9dd7530ec0e777f149dc7829a715a5bd47e273c794b4654dbb65f0453c7",
+          "source": "text_memes/55f8044877dbebcc688787423d70bca2.jpg"
+        },
+        "T20": {
+          "category": "Text-heavy",
+          "file_sha256": "40b3821910cd1795bf2ad0966143e937ff41d6f431af5a79253cd7c21973c24b",
+          "gray_sha256": "7dec421f51b3c564dc3c20452c70c7714b75c5eeef53e867f02cee0d21e55d8b",
+          "source": "text_memes/849d30298a9d62cfc8052126b5d7065e.jpg"
+        },
+        "T21": {
+          "category": "Text-heavy",
+          "file_sha256": "d9381dfdcfe3e3ac3b73b44ed9148d0f85ecb942fa42e2abdc41a3f83ac550cf",
+          "gray_sha256": "9df3c5de8016a383416f82c11460492b4e9fefd836b24ac4aefc4dbab735c0c7",
+          "source": "text_memes/3ae46c34bf06af1e1d9dda4931773efc.jpg"
+        },
+        "T22": {
+          "category": "Text-heavy",
+          "file_sha256": "c5e1ca677e29af68bddad8266b13058684b58149664894e3c7b424ac664ede54",
+          "gray_sha256": "bd710d45e1b5f61adc66c61a1bf24088626e6ae9b62496b9183276fbc379e060",
+          "source": "text_memes/ac324fda62f33df1a15a2d4817b17a0e.jpg"
+        },
+        "T23": {
+          "category": "Text-heavy",
+          "file_sha256": "73ea25850b58e9817dcd6381684a51f822e68bb38e252ff5733ef372ca1ced2d",
+          "gray_sha256": "0add499d49a11dbd385ddf56a8b4fa26eeff50b2e5b51e0db2b08e617ccdb624",
+          "source": "text_memes/2ae42c383fa27a3e4ab20ae05d33fee9.jpg"
+        },
+        "T24": {
+          "category": "Text-heavy",
+          "file_sha256": "a2e77d89043edae9f14ce55cf5ae6cea56c6c9a70b9ef2d6e5b68101b3ec1d20",
+          "gray_sha256": "cb3e7db667805fd28d64319c4a5372d149626b30d56cf78c5c972f49742a3257",
+          "source": "text_memes/57d01b3d7e028ab3b8d9ed36e10a2344.jpg"
+        },
+        "T25": {
+          "category": "Text-heavy",
+          "file_sha256": "b4736a96d1a5fc8694b2557d8de31dc3b00057aa2948d03353dd40f9ff23861c",
+          "gray_sha256": "7c799dc319b762c87a0adb4d999b37707fe6a02ec119e31561403792f1371fb5",
+          "source": "text_memes/5473f793095b870e8705fe0e2f6a5b78.jpg"
+        },
+        "T26": {
+          "category": "Text-heavy",
+          "file_sha256": "9ed210992fb583836cb5f2406ab6d23a1767154decb5554ba77d4dd9f6c9d7b2",
+          "gray_sha256": "75d0fed6a2fd8172bd20a858d02ce70136defa0f06e88e6df7028ef07851a331",
+          "source": "text_memes/9dc0604dcf1059510ecceeaa6bfb64e7.jpg"
+        },
+        "T27": {
+          "category": "Text-heavy",
+          "file_sha256": "73f10001771da1022a55055b9dda910a300f53ab393a74d7f6a1b7e9e7c94788",
+          "gray_sha256": "b76cb981bf5739d3336d08ce459f5ba2d53d60eeda166ef47de67cf6d6cd4e82",
+          "source": "text_memes/8ab53a13a2038395404a01727b1890b0.jpg"
+        },
+        "T28": {
+          "category": "Text-heavy",
+          "file_sha256": "f04592d0b6d44bcc4e9a04215454109884346dc3befd3b1497710966d5b6495e",
+          "gray_sha256": "fec805ec62e6361116716d7faabee2a63afec28b8851a5ba43fbb810bf00dd9f",
+          "source": "text_memes/7642149d0b9eeee100ad28b0834c0510.jpg"
+        },
+        "T29": {
+          "category": "Text-heavy",
+          "file_sha256": "8c92b59bad7cf21a0ff486cf7166c3cf97a07c1b48b161e1e56a1b8b2a36ca83",
+          "gray_sha256": "78fc0a77e59250c2eb83a7b3ba74fc3bbd6589eeecc2dd668b5ca3de35c5c968",
+          "source": "text_memes/9986fa0960e27de8b6880e4ea4cab1fe.jpg"
+        },
+        "T30": {
+          "category": "Text-heavy",
+          "file_sha256": "97f4b711446e25f724d19593c344e479e83a9400d96dc1105226973f50466ffe",
+          "gray_sha256": "81c006217d5f5cadb183cea3e258e5de9d8a224a587194bc4624e83db135bb2b",
+          "source": "text_memes/4c851f566e2dcf47a5c85cb072532063.jpg"
+        }
+      },
+      "selection": "30 lowest exact crop-loss ratios per category, then filename"
+    },
+    "primary_ssim_threshold": 0.9,
+    "python_version": "3.12.14",
+    "samples_per_category": 30,
+    "scalar_storage": "Equal precision, dense mn versus k(m+n+1) and largest feasible square thumbnail",
+    "selected_ranks": [
+      1,
+      5,
+      10,
+      15,
+      25,
+      50,
+      75,
+      100,
+      150,
+      200
+    ],
+    "ssim": {
+      "C1": 6.502500000000001,
+      "C2": 58.522499999999994,
+      "K1": 0.01,
+      "K2": 0.03,
+      "boundary": "reflect filter, discard three border centers on each side",
+      "covariance": "sample, denominator N−1 for each valid window",
+      "dynamic_range": 255.0,
+      "scoring_input": "clip reconstruction to [0,255], without rounding",
+      "weighting": "uniform",
+      "window": [
+        7,
+        7
+      ]
+    },
+    "ssim_decrease_atol": 1e-12,
+    "ssim_thresholds": [
+      0.8,
+      0.9,
+      0.95
+    ]
+  },
+  "execution": {
+    "duration_seconds": 187.10048520809505,
+    "failed_images": 0,
+    "primary_svd_count": 90,
+    "successful_images": 90
+  },
+  "files": {
+    "baseline_comparison.csv": {
+      "rows": 900,
+      "sha256": "25ae61a32d0d9fa1ebcdb6fcde44d555d20d01d3ff1e02ebc47ceaee6a929eb0"
+    },
+    "image_summary.csv": {
+      "rows": 90,
+      "sha256": "89f9310ad3bf74163d120359e49cd8278eea9f3fc3d23f18c7f4c0007cfce2ea"
+    },
+    "minimum_ranks.csv": {
+      "rows": 270,
+      "sha256": "0105d6d79f1f81d8b757bfa73d232832e1f0f9224c7f2f4f3e3e2943b932334c"
+    },
+    "reconstruction_metrics.csv": {
+      "rows": 22950,
+      "sha256": "7390c46936a44b9c22965d255f5e45e5c5a89554593c2f6e7c71a2bbf2a41220"
+    },
+    "singular_values.csv": {
+      "rows": 46080,
+      "sha256": "dd7d16c3f0759eda53ef1bfe10a928d1b0f4b8b5a942e1f1022eb3b0f22f127f"
+    }
+  }
+}
