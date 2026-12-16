@@ -8,7 +8,7 @@ First Semester, Academic Year 2026–2027
 
 This project compares how reaction, multi-panel, and text-heavy memes respond to low-rank approximation. It measures how many singular components are needed to preserve image structure and compares truncated SVD with bilinear resampling at comparable storage budgets.
 
-[Complete Notebook](MemeSVD.ipynb) · [Dataset Documentation](dataset/DATASET.md) · [Experimental Results](#key-experimental-findings) · [Installation Instructions](#installation-and-reproducibility)
+[Complete Notebook](MemeSVD.ipynb) · [Dataset Documentation](dataset/DATASET.md) · [Experimental Results](#key-experimental-findings) · [Installation Instructions](#installation-and-reproducibility) · [Final Paper](#MemeSVD_FINAL_REPORT.pdf)
 
 ![Standardized examples R12, M02, and T19 with SVD reconstructions at ranks 5, 25, 50, and 100 and a labeled SSIM score for each reconstruction](output/06_experimental_results/figures/representative_reconstructions.png)
 
